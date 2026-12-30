@@ -86,16 +86,8 @@ export const NavMenuItem = ({
 export const FooterCopyright = ({ site_name }: { site_name: string }) => (
   <div className="border-t border-gray-600 pt-5">
     <div className="text-sm text-gray-200">
-      © Copyright {new Date().getFullYear()} by {site_name}. Built with ♥ by{' '}
-      <a
-        className="text-cyan-400 hover:underline"
-        href="https://creativedesignsguru.com"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        CreativeDesignsGuru
-      </a>
-      .
+      © {new Date().getFullYear()} {site_name}. Diseñado y desarrollado por
+      Enrique Albert Caballero.
     </div>
   </div>
 );
@@ -151,7 +143,7 @@ export const Project = ({
     <div className="shrink-0">
       <a href={link}>
         <img
-          className="h-36 w-36 hover:translate-y-1"
+          className="h-36 w-36 rounded-lg object-cover hover:translate-y-1"
           src={img.src}
           alt={img.alt}
           loading="lazy"
