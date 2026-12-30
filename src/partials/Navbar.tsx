@@ -32,7 +32,7 @@ const Navbar = () => (
       <NavMenu>
         <NavMenuItem href="https://github.com/enalcadev">GitHub</NavMenuItem>
         <NavMenuItem href="https://www.linkedin.com/in/enrique-albert-caballero-844a848a/">
-          LinkedInc
+          LinkedIn
         </NavMenuItem>
         <NavMenuItem href="https://drive.google.com/file/d/15MItHyI14vX1kYSjysXY44WLxfSoFMJ_/view">
           CV
