@@ -1,12 +1,30 @@
-import type {
-  IFrontmatter,
-  MarkdownInstance,
-} from 'astro-boilerplate-components';
+export interface IFrontmatter {
+  title: string;
+  description: string;
+  pubDate: string;
+  imgSrc: string;
+  imgAlt: string;
+  draft?: boolean;
+}
 
-export const sortByDate = (posts: MarkdownInstance<IFrontmatter>[]) => {
+export interface BlogPostEntry {
+  url: string;
+  frontmatter: IFrontmatter;
+}
+
+export interface BlogPostsPage {
+  data: BlogPostEntry[];
+  currentPage: number;
+  url: {
+    prev?: string;
+    next?: string;
+  };
+}
+
+export const sortByDate = (posts: BlogPostEntry[]) => {
   return posts.sort(
     (a, b) =>
       new Date(b.frontmatter.pubDate).valueOf() -
-      new Date(a.frontmatter.pubDate).valueOf()
+      new Date(a.frontmatter.pubDate).valueOf(),
   );
 };
