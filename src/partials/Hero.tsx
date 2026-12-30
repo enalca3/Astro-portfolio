@@ -1,9 +1,4 @@
-import {
-  GradientText,
-  HeroAvatar,
-  HeroSocial,
-  Section,
-} from 'astro-boilerplate-components';
+import { GradientText, HeroAvatar, HeroSocial, Section } from './Components';
 
 const Hero = () => (
   <Section>
@@ -56,6 +51,9 @@ const Hero = () => (
               src="/assets/images/MdiLinkedin.webp"
               alt="Linkedin icon"
             />
+          </a>
+          <a href="https://drive.google.com/file/d/15MItHyI14vX1kYSjysXY44WLxfSoFMJ_/view">
+            <HeroSocial src="/assets/images/file-user.webp" alt="CV icon" />
           </a>
         </>
       }

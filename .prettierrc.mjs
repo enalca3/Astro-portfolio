@@ -1,0 +1,13 @@
+export default {
+  plugins: ['prettier-plugin-astro'],
+  singleQuote: true,
+  endOfLine: 'auto',
+  overrides: [
+    {
+      files: '**/*.astro',
+      options: {
+        parser: 'astro',
+      },
+    },
+  ],
+};
