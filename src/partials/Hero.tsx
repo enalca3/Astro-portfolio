@@ -53,7 +53,7 @@ const Hero = () => (
             />
           </a>
           <a href="https://drive.google.com/file/d/15MItHyI14vX1kYSjysXY44WLxfSoFMJ_/view">
-            <HeroSocial src="/assets/images/MdiLinkedin.png" alt="CV icon" />
+            <HeroSocial src="/assets/images/file-user.webp" alt="CV icon" />
           </a>
         </>
       }
