@@ -1,8 +1,9 @@
-import type { IFrontmatter } from 'astro-boilerplate-components';
-import { PostContent, PostHeader, Section } from 'astro-boilerplate-components';
 import type { ReactNode } from 'react';
 
 import { AppConfig } from '@/utils/AppConfig';
+import type { IFrontmatter } from '@/utils/Posts';
+
+import { PostContent, PostHeader, Section } from './Components';
 
 type IBlogPostProps = {
   frontmatter: IFrontmatter;
